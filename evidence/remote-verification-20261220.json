@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-12-20T17:40:00+00:00",
+  "pinned_revision": "9e76e6bbcd77e464eeeac3d0637d431ac4ed0f8f",
+  "data_revision": "76d5884e37a3923496456933236407f74af7db5c",
+  "aux_docs_revision": "3d2fb6ddcbb2da94192ff73e33fa71d7fb486ea8",
+  "rollback_revision_october_release": "0af11263f07fa76d40b2f1d78244967c94377fd6",
+  "anonymous_range_check": {
+    "url": "https://huggingface.co/datasets/Nason/medicaid-enrollment-database/resolve/9e76e6bbcd77e464eeeac3d0637d431ac4ed0f8f/medicaid-enrollment.duckdb",
+    "request": "Range: bytes=0-15, no credentials",
+    "status": 206,
+    "content_range": "bytes 0-15/3944448",
+    "first_bytes_contain": "DUCK magic at offset 8"
+  },
+  "anonymous_httpfs_query": {
+    "client": "duckdb 1.4.3 httpfs, HF_TOKEN unset, fresh HOME",
+    "results": {
+      "count_enrollment": 11322,
+      "max_preliminary_period": "202608",
+      "august_preliminary_total": 72825749
+    }
+  }
+}

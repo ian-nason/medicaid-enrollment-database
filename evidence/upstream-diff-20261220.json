@@ -1,0 +1,32 @@
+{
+  "compared": "published October-release artifact (HF revision 0af11263, sha256 758abed5...) vs pi-dataset-november-2026-release.csv",
+  "rows": {
+    "october": 11220,
+    "november": 11322,
+    "added": 102
+  },
+  "periods_added": [
+    [
+      "202608",
+      "P"
+    ],
+    [
+      "202607",
+      "U"
+    ]
+  ],
+  "periods_dropped": [],
+  "overlapping_rows_revised": 114,
+  "revised_by_state": {
+    "NM": 103,
+    "MD": 6,
+    "KY": 3,
+    "SC": 1,
+    "WY": 1
+  },
+  "notes": [
+    "NM restated applications_for_financial_assistance_submitted_to_the_state_based_marketplace and the derived state-level total from 2022-04 onward; MD revised the same fields in six 2026 rows.",
+    "SC revised June 2026 updated enrollment (total 958,052 -> 980,754; Medicaid 846,524 -> 867,507; CHIP 111,528 -> 113,247; child 595,648 -> 607,464; adult 362,404 -> 373,290) and added footnote 'Includes Retroactive Enrollments'.",
+    "KY revised total_call_center_volume in three cells; WY revised one new-applications count (1,392 -> 1,464)."
+  ]
+}

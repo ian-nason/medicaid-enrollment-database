@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "source_rows_compared": 11322,
+  "source_cells_compared": 498168,
+  "cell_mismatches": 0,
+  "null_count_columns_reconciled": 47,
+  "examples": [
+    {
+      "sql": "-- Compare the same report type across months. Enrollment is a stock.\nSELECT reporting_month, SUM(total_medicaid_and_chip_enrollment) AS reported_enrollment,\n       COUNT(total_medicaid_and_chip_enrollment) AS states_reporting,\n       COUNT(*) FILTER (WHERE total_medicaid_and_chip_enrollment_footnotes IS NOT NULL) AS states_with_notes\nFROM monthly_updated\nGROUP BY reporting_month\nORDER BY reporting_month DESC\nLIMIT 12",
+      "rows": 12,
+      "first_row": [
+        "2026-07-01",
+        "73451276",
+        "51",
+        "5"
+      ]
+    },
+    {
+      "sql": "-- Latest preliminary observations, with their footnotes visible.\nSELECT state_abbreviation, total_medicaid_enrollment, total_chip_enrollment,\n       total_medicaid_and_chip_enrollment_footnotes\nFROM monthly_preliminary\nWHERE reporting_period = '202607'\nORDER BY state_abbreviation\nLIMIT 5",
+      "rows": 5,
+      "first_row": [
+        "AK",
+        "186875",
+        "12076",
+        null
+      ]
+    },
+    {
+      "sql": "-- Baseline values are a three-month average, not a September monthly count.\nSELECT state_abbreviation, total_medicaid_and_chip_enrollment,\n       total_medicaid_and_chip_enrollment_footnotes\nFROM baseline_enrollment\nORDER BY state_abbreviation",
+      "rows": 51,
+      "first_row": [
+        "AK",
+        "122334",
+        null
+      ]
+    }
+  ],
+  "artifact_sha256": "ba25a34ac503af0159e07bf19026b312989b7d40281df4e24b20a15e1c6641fa"
+}
