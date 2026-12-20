@@ -27,7 +27,7 @@ with source.open(encoding='utf-8-sig',newline='') as f:
             expected=None if raw=='' else int(raw) if typ=='BIGINT' else Decimal(raw) if typ.startswith('DECIMAL') else raw
             assert actual==expected,(n,name,raw,actual)
             cells+=1
-    assert n==len(rows)==11220
+    assert n==len(rows)==11322
 examples=[]
 for sql in (ROOT/'examples.sql').read_text().split(';'):
     if sql.strip():

@@ -27,17 +27,17 @@ duckdb.connect = limited_connect
 assert datapond.list()==['medicaid-enrollment']
 con = datapond.connect('medicaid-enrollment',quiet=True)
 try:
-    assert con.execute('SELECT count(*) FROM enrollment').fetchone()[0]==11220
-    assert con.execute('SELECT count(*) FROM monthly_updated').fetchone()[0]==5559
-    assert con.execute('SELECT count(*) FROM monthly_preliminary').fetchone()[0]==5610
+    assert con.execute('SELECT count(*) FROM enrollment').fetchone()[0]==11322
+    assert con.execute('SELECT count(*) FROM monthly_updated').fetchone()[0]==5610
+    assert con.execute('SELECT count(*) FROM monthly_preliminary').fetchone()[0]==5661
     assert con.execute('SELECT count(*) FROM baseline_enrollment WHERE reporting_month IS NULL').fetchone()[0]==51
-    assert con.execute("SELECT sum(total_medicaid_and_chip_enrollment) FROM monthly_preliminary WHERE reporting_period='202607'").fetchone()[0]==72946510
+    assert con.execute("SELECT sum(total_medicaid_and_chip_enrollment) FROM monthly_preliminary WHERE reporting_period='202608'").fetchone()[0]==72825749
     assert con.execute('SELECT count(*) FROM _metadata').fetchone()[0]==2
     datapond.describe('medicaid-enrollment')
     datapond.describe('medicaid-enrollment',table='enrollment')
     try: con.execute('DELETE FROM enrollment'); raise AssertionError('Write unexpectedly allowed')
     except duckdb.InvalidInputException: pass
-    example=con.execute("SELECT state_abbreviation,total_medicaid_enrollment,total_chip_enrollment FROM monthly_preliminary WHERE reporting_period='202607' ORDER BY state_abbreviation LIMIT 3").fetchall()
-    print(json.dumps({'passed':True,'client':'Python datapond','version':importlib.metadata.version('datapond'),'duckdb':duckdb.__version__,'rows':11220,'july_total':72946510,'example':example,'connection_adapter':'resource limits and workspace extension cache only'}))
+    example=con.execute("SELECT state_abbreviation,total_medicaid_enrollment,total_chip_enrollment FROM monthly_preliminary WHERE reporting_period='202608' ORDER BY state_abbreviation LIMIT 3").fetchall()
+    print(json.dumps({'passed':True,'client':'Python datapond','version':importlib.metadata.version('datapond'),'duckdb':duckdb.__version__,'rows':11322,'august_total':72825749,'example':example,'connection_adapter':'resource limits and workspace extension cache only'}))
 finally:
     con.close()
