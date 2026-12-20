@@ -1,0 +1,86 @@
+{
+  "attach_file": "medicaid-enrollment.duckdb",
+  "build": {
+    "built_at": "2026-12-20T17:31:38Z",
+    "command": "/home/inason/datapond-maintenance/datapond-build/src/datapond_build/publish.py --db artifacts-release/medicaid-enrollment.duckdb --card card.yaml --dictionary DICTIONARY.md --dataset-id medicaid-enrollment --source-manifest source-lock.json --data-date-range 2017-06..2026-08 --manifest-out artifacts-release/release-manifest.json",
+    "environment": "python 3.12.3, duckdb 1.5.5, Linux x86_64",
+    "git_commit": "93c0d4c5cef68460e55c4056cb8d3dafc421a211"
+  },
+  "coverage": {
+    "data_date_range": "2017-06..2026-08"
+  },
+  "dataset_id": "medicaid-enrollment",
+  "dictionary_file": "DICTIONARY.md",
+  "files": [
+    {
+      "bytes": 3944448,
+      "name": "medicaid-enrollment.duckdb",
+      "role": "database",
+      "sha256": "ba25a34ac503af0159e07bf19026b312989b7d40281df4e24b20a15e1c6641fa"
+    },
+    {
+      "bytes": 6256,
+      "name": "DICTIONARY.md",
+      "role": "dictionary",
+      "sha256": "e7d32adfb5e4ec21e016f313611123121e95fccdef7a59f97bd25fd93615aebb"
+    }
+  ],
+  "hf_repo": "Nason/medicaid-enrollment-database",
+  "manifest_version": 1,
+  "rights": {
+    "license": "other",
+    "license_link": "https://www.usa.gov/government-works",
+    "license_name": "us-government-public-domain"
+  },
+  "schema": {
+    "table_rows": {
+      "enrollment": 11322,
+      "field_definitions": 44
+    },
+    "tables": 2,
+    "total_rows": 11366
+  },
+  "sources": {
+    "bytes": 4593444,
+    "dataset_id": "6165f45b-ca93-5bb5-9d06-db29c692a360",
+    "file": "pi-dataset-november-2026-release.csv",
+    "http_headers": {
+      "Content-Length": "not advertised; the December 2026 server omitted Content-Length on identity HEAD/GET responses, so size was verified from the saved decoded bytes",
+      "Content-Type": "application/octet-stream",
+      "ETag": "\"97b39b537c84776037c4c8e2822d33fd:1794838215.147379\"",
+      "Last-Modified": "Mon, 16 Nov 2026 14:10:15 GMT"
+    },
+    "license": "https://www.usa.gov/government-works",
+    "max_download_bytes": 33554432,
+    "release": "pi-dataset-november-2026-release",
+    "retrieved_at_utc": "2026-12-20T17:24:35+00:00",
+    "sha256": "620a06995cc0e786e12febbd38e8ef6bf91f3d9bcd7cd58dc1993d96edc61020",
+    "source-dictionary.json": {
+      "bytes": 18840,
+      "sha256": "5165e5c350cef3cbc697d88b6e623b62100cdbf6bcd34d07ed939d8abec4aa92"
+    },
+    "source-metadata.json": {
+      "bytes": 2159,
+      "sha256": "6e4c82b37a92e8c33e3a93a871d49f8c3e9c17ac24587447b0698936f62b9813"
+    },
+    "source_version": "2026-11-30T19:00:00+00:00",
+    "url": "https://download.medicaid.gov/data/pi-dataset-november-2026-release.csv"
+  },
+  "verified": {
+    "data_revision": "76d5884e37a3923496456933236407f74af7db5c",
+    "methods": {
+      "DICTIONARY.md": "git-blob-sha1",
+      "README.md": "git-blob-sha1",
+      "medicaid-enrollment.duckdb": "lfs-sha256",
+      "release-manifest.json": "git-blob-sha1"
+    },
+    "revision": "9e76e6bbcd77e464eeeac3d0637d431ac4ed0f8f",
+    "urls": {
+      "DICTIONARY.md": "https://huggingface.co/datasets/Nason/medicaid-enrollment-database/resolve/9e76e6bbcd77e464eeeac3d0637d431ac4ed0f8f/DICTIONARY.md",
+      "README.md": "https://huggingface.co/datasets/Nason/medicaid-enrollment-database/resolve/9e76e6bbcd77e464eeeac3d0637d431ac4ed0f8f/README.md",
+      "medicaid-enrollment.duckdb": "https://huggingface.co/datasets/Nason/medicaid-enrollment-database/resolve/9e76e6bbcd77e464eeeac3d0637d431ac4ed0f8f/medicaid-enrollment.duckdb",
+      "release-manifest.json": "https://huggingface.co/datasets/Nason/medicaid-enrollment-database/resolve/9e76e6bbcd77e464eeeac3d0637d431ac4ed0f8f/release-manifest.json"
+    },
+    "verified_at": "2026-12-20T17:31:41Z"
+  }
+}
